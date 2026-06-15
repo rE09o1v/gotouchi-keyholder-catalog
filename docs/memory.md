@@ -8,6 +8,7 @@
 - データ版: `catalog-2026-06-16-v1`
 - 構成: React + TypeScript + Viteの静的サイト。実行時Sheets接続とバックエンドはない。
 - 利用者状態: `localStorage` v1。`datasetVersion` 不一致時は空状態へ戻す。
+- 公開URL: https://re09o1v.github.io/gotouchi-keyholder-catalog/
 
 ## 採用済み判断
 
