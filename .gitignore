@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+.playwright-mcp/
+work/
+outputs/
+sheet-reference.png
+site-desktop.png
